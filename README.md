@@ -117,7 +117,7 @@ command:
 
     docker volume rm my_named_volume
 ## Outputs:
-### 1. Bind Volome
+### 1. Bind Volume
 
 ![](./Img/Bind%20Output.png)
 
